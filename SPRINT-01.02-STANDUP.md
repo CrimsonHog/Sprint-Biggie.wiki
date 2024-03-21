@@ -7,8 +7,10 @@ Standup 1
 [ ] Project
 [ ] Using issues
 [ ] Slades click on recipe
+
 [ ] Milestone for each sprint
 [ ] Went over story card
+
 [ ] Went through render
 
 [ ] On project board, created issue and add milestone
