@@ -1,1 +1,4 @@
-## Brody and Slade in attendance
+- **Brody Coan** and **Slade Berryman** notes
+
+***
+## First Section
