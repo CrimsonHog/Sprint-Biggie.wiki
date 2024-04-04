@@ -15,6 +15,6 @@ John: Working on tidying up website, helping with issues that Slade/Rinke come u
 
 ### Standup Notes
 
-Barry said to focus on the crud and app first and foremost, don't have to focus on extra stuff unless we feel good about everything.
+Cumbie said to focus on the crud and app first and foremost, don't have to focus on extra stuff unless we feel good about everything.
 
-Cards for recipes (Ideas): Have a card popout to allow user to edit, instead of loading an entire new page Could have the card with the recipe just expand instead of going to a seperate page
+Cards for recipes (Ideas): Have a card pop out to allow user to edit, instead of loading an entire new page Could have the card with the recipe just expand instead of going to a separate page
