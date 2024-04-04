@@ -13,7 +13,7 @@ Created issues to keep us on track, seperate from milestones so we know priority
 Rinke: Main person working on database/api calls
 John: Working on tidying up website, helping with issues that Slade/Rinke come up with (Planned to overhaul front end website after we finish up back end and all the calls for front end)
 
-### In class
+### Standup Notes
 
 Barry said to focus on the crud and app first and foremost, don't have to focus on extra stuff unless we feel good about everything.
 
