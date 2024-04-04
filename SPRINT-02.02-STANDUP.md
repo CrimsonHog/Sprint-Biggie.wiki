@@ -1,4 +1,4 @@
-## App (Front/Back end)
+# App (Front/Back end)
 
 Front end almost done
 Render is up and running
@@ -9,12 +9,11 @@ Crud operators:
 * Update/Delete in progress
 Created issues to keep us on track, seperate from milestones so we know priority on tasks
 
-Team Members
-Slade: main person working on EJS 
+## Team Members doing standup
 Rinke: Main person working on database/api calls
-Brody and John: Working on tidying up website, helping with issues that Slade/Rinke come up with (Planned to overhaul front end website after we finish up back end and all the calls for front end)
+John: Working on tidying up website, helping with issues that Slade/Rinke come up with (Planned to overhaul front end website after we finish up back end and all the calls for front end)
 
-##In class
+### In class
 
 Barry said to focus on the crud and app first and foremost, don't have to focus on extra stuff unless we feel good about everything.
 
