@@ -16,4 +16,9 @@ what worked, didnt work, what we tried
 ### WRAP UP: (Criddle)
 Final story where we may go with it on 99, ask for questions or comments
 
+## REVIEW
 
+* add a footer
+* present as one user's viewpoint
+* change the names to stand out a little more
+* add buttons for maybe like breakfast, 
