@@ -14,4 +14,6 @@ present the round trip from mongo and/or to sign in
 what worked, didnt work, what we tried
 
 ### WRAP UP: (Criddle)
-Final storym where we may go with it on 99, ask for questions or comments
+Final story where we may go with it on 99, ask for questions or comments
+
+
